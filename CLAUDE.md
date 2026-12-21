@@ -14,6 +14,10 @@ Cross-project defaults for how I work. Preferences, not hard rules - use judgmen
   handling, security issues, and regressions. Fix what you find (or call it out)
   before opening the PR rather than leaving it for reviewers to catch.
 
+## Commits and PRs
+- Don't add AI attribution to commits or PRs: no "Generated with ..." lines, no
+  `Co-Authored-By` trailers for an AI. This includes messages written by hand.
+
 ## Testing
 - Prefer end-to-end testing that drives the real app (Playwright or Chrome MCP)
   over assuming unit tests are sufficient. Unit tests verify pieces in isolation;
